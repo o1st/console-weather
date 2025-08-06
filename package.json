@@ -1,6 +1,6 @@
 {
-    "name": "console-weather",
-    "version": "0.0.1",
+    "name": "cls-weather-view",
+    "version": "1.0.0",
     "description": "A simple console application to display weather information",
     "main": "weather.js",
     "type": "module",

@@ -1,0 +1,21 @@
+{
+    "name": "console-weather",
+    "version": "0.0.1",
+    "description": "A simple console application to display weather information",
+    "main": "weather.js",
+    "type": "module",
+    "bin": {
+        "weather": "weather.js"
+    },
+    "author": {
+        "name": "Ostap Fedchenko"
+    },
+    "scripts": {
+        "start": "node weather.js"
+    },
+    "dependencies": {
+        "axios": "^0.21.1",
+        "chalk": "^4.1.0",
+        "dedent-js": "^1.0.1"
+    }
+}
